@@ -14,7 +14,7 @@ const config = {
 			strict: true
 		}),
 		paths: {
-			base: process.argv.includes('dev') ? '' : '/blog'
+			base: process.argv.includes('dev') ? '' : '/PersonalBlog'
 		}
 	}
 };
