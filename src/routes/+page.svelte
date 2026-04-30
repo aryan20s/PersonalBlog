@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { PageData } from './$types';
+	import { base } from '$app/paths';
 
 	let { data }: { data: PageData } = $props();
 </script>
@@ -14,7 +15,7 @@
 
 {#each data.posts as post (post.slug)}
 	<div class="post">
-		<h2><a href="/{post.slug}">{post.title}</a></h2>
+		<h2><a href="{base}/{post.slug}">{post.title}</a></h2>
 		<time>{post.date}</time> <span class="tag">‣ {post.tag}</span>
 		<p>{post.summary}</p>
 	</div>
